@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kenyasms"
+version = "1.0.0"
+description = "Official Python SDK for KenyaSMS — Bulk SMS, 24/7 OTP verification, and phone number lookup across Safaricom, Airtel Kenya, and Telkom Kenya."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Webzilla Creators", email = "webzillacreators@gmail.com"}
+]
+keywords = [
+  "kenyasms",
+  "bulk-sms-kenya",
+  "kenya-sms-api",
+  "safaricom-sms",
+  "mpesa-sms",
+  "otp-kenya",
+  "sms-gateway-kenya"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Communications"
+]
+
+[project.urls]
+Homepage = "https://kenyasms.com"
+Documentation = "https://kenyasms.com/api-documentation"
+Repository = "https://github.com/sylumx/kenyasms-python"
+Issues = "https://github.com/sylumx/kenyasms-python/issues"
